@@ -13,7 +13,7 @@ Welcome to my radical growth journey! My goal is to master the intersection of *
 
 | #  | Project Name | Category | Size | Status | Repo Link |
 |:---|:---|:---|:---|:---|:---|
-| 01 | Automated Resource Monitor | DevOps | Small | 🛠️ In Progress | [Link](#) |
+| 01 | Automated Resource Monitor | DevOps | Small | 🛠️ In Progress | [Link](https://github.com/olliewh00/arc) |
 | 02 | Image Metadata Scraper | BI / CV | Small | ⏳ Pending | - |
 | 03 | Bulk File Renamer (Regex) | Python | Small | ⏳ Pending | - |
 | 04 | SQL Database Seeder (Faker) | BI | Small | ⏳ Pending | - |
@@ -43,8 +43,8 @@ Welcome to my radical growth journey! My goal is to master the intersection of *
 - **DevOps:** Docker, GitHub Actions, AWS, Terraform, Kubernetes
 
 ## 🔗 Connect with Me
-- **LinkedIn:** [Insert Your LinkedIn Profile Link Here]
-- **GitHub:** [Insert Your GitHub Profile Link Here]
+- **LinkedIn:** www.linkedin.com/in/ryanoliver-roberts
+- **GitHub:** github.com/olliewh00
 
 ---
 *“Done is better than perfect.” – Committing daily until 2027.*
