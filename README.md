@@ -13,27 +13,10 @@ Welcome to my radical growth journey! My goal is to master the intersection of *
 
 | #    | Project Name                 | Category    | Size   | Status        | Repo Link                                |
 | :--- | :--------------------------- | :---------- | :----- | :------------ | :--------------------------------------- |
-| 01   | Automated Resource Monitor   | DevOps      | Small  | 🛠️ In Progress | [Link](https://github.com/olliewh00/arc) |
-| 02   | Image Metadata Scraper       | BI / CV     | Small  | ⏳ Pending     | -                                        |
-| 03   | Bulk File Renamer (Regex)    | Python      | Small  | ⏳ Pending     | -                                        |
-| 04   | SQL Database Seeder (Faker)  | BI          | Small  | ⏳ Pending     | -                                        |
-| 05   | Website Uptime Checker       | DevOps      | Small  | ⏳ Pending     | -                                        |
-| 06   | Simple Sentiment Analyzer    | AI/ML       | Small  | ⏳ Pending     | -                                        |
-| 07   | Docker "Hello World" API     | DevOps      | Small  | ⏳ Pending     | -                                        |
-| 08   | Personal Finance Dashboard   | BI          | Medium | ⏳ Pending     | -                                        |
-| 09   | Real-time Object Counter     | AI / CV     | Medium | ⏳ Pending     | -                                        |
-| 10   | Log Analysis Pipeline        | DevOps      | Medium | ⏳ Pending     | -                                        |
-| 11   | Stock Market Predictor       | AI / ML     | Medium | ⏳ Pending     | -                                        |
-| 12   | Automated Resume Parser      | AI / NLP    | Medium | ⏳ Pending     | -                                        |
-| 13   | CI/CD Pipeline Lab           | DevOps      | Medium | ⏳ Pending     | -                                        |
-| 14   | Portfolio Health Monitor     | BI          | Medium | ⏳ Pending     | -                                        |
-| 15   | AI-Powered Smart Inventory   | CV / BI     | Big    | ⏳ Pending     | -                                        |
-| 16   | End-to-End MLOps Pipeline    | AI / DevOps | Big    | ⏳ Pending     | -                                        |
-| 17   | Infrastructure as Code (IaC) | DevOps      | Big    | ⏳ Pending     | -                                        |
-| 18   | Social Media Trend Analyzer  | AI / BI     | Big    | ⏳ Pending     | -                                        |
-| 19   | Face Recognition Attendance  | AI / CV     | Big    | ⏳ Pending     | -                                        |
-| 20   | Kubernetes Deployment Lab    | DevOps      | Big    | ⏳ Pending     | -                                        |
-
+| 01   | Automated Resource Monitor   | DevOps      | Small  |DONE ✅       | [Link](https://github.com/olliewh00/arc) |
+| 02   | Image Metadata Scraper       | BI / CV     | Small  | DONE ✅    | [Link](https://github.com/olliewh00/image-scrapper) |
+| 03   | Sentiment Analysis           | Python      | Small  | DONE ✅     | [Link](https://github.com/olliewh00/sentiment-analysis) |
+| 04   | Multithread url Monitor      | Python      | Small  | DONE ✅     | [Link](https://github.com/olliewh00/multithread-url-monitor) |
 ---
 
 ## 🧠 Tech Stack
